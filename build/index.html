@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../output.css">
+    <script src="https://kit.fontawesome.com/afe7a3ae6b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="">
+
+        <div class="flex justify-between h-15 px-6 py-5 shadow-sm mb-5 fixed top-0 left-0 w-full">
+            <h1 class="text-xl font-semibold">Food Ninja</h1>
+            <button type='button' id="burger">
+                <img src="img/burger.svg" alt="" class=" h-5 w-12 md:hidden sm:hidden cursor-pointer">
+            </button>
+            <nav class="hidden gap-8 sm:flex md:flex" id="menu">
+                <a href="#" class="">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+            <nav class="flex gap-8 flex-col md:hidden sm:hidden p-15 bg-gray-300 shadow-sm absolute text-center ml-40 mt-10" id="mobile-menu">
+                <a href="#" class="">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+
+        <div class="flex justify-end gap-7 mr-5 mt-20 mb-5 text-red-500">
+            <button class="rounded-3xl bg-white w-20 h-9 font-bold border-2 border-red-600 cursor-pointer hover:bg-red-500 hover:text-white">LOG IN</button>
+            <button class="rounded-3xl bg-white w-20 h-9 font-bold border-2 border-red-600 cursor-pointer hover:bg-red-500 hover:text-white">SIGN IN</button>
+        </div>
+
+        <div class="pl-40 ">
+            <h1 class="text-3xl font-bold">Reciepes</h1>
+            <h3 class="mb-10 font-light">For Ninjas</h3>
+        </div>
+
+        <div class="">
+            <h5 class="pl-10 mb-6">Latest Reciepes</h5>
+            <div class="grid md:grid-cols-3 sm:grid-cols-2 mb-7">
+                <div class="w-70  h-80 ml-9 mb-6 rounded-sm shadow-sm">
+                    <img src="img/pizza.jpg" alt="" class="w-full object-cover h-60 ">
+                    <h3 class="pl-6 pt-3 font-bold">Pizza Pepperoni</h3>
+                    <h4 class="pl-6 pt-2 font-extralight">Recipe by Salami</h4>
+                </div>
+                <div class="w-70  h-80 ml-10 mb-6 rounded-sm shadow-sm">
+                    <img src="img/cake.avif" alt="" class="w-full object-cover h-60 ">
+                    <h3 class="pl-6 pt-3 font-bold">Chocolate Cake</h3>
+                    <h4 class="pl-6 pt-2 font-extralight">Recipe by Samson</h4>
+                </div>
+                <div class="w-70  h-80 ml-10 mb-6 rounded-sm shadow-sm">
+                    <img src="img/sandwish.webp" alt="" class="w-full object-cover h-60 ">
+                    <h3 class="pl-6 pt-3 font-bold">chicken Sandwish</h3>
+                    <h4 class="pl-6 pt-2 font-extralight">Recipe by josh</h4>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <h5 class="pl-10 mb-6">Most Popular</h5>
+            <div class="grid md:grid-cols-3 sm:grid-cols-2">    
+                <div class="w-70  h-80 ml-9 mb-6 rounded-sm shadow-sm">
+                    <img src="img/pizza.jpg" alt="" class="w-full object-cover h-60 ">
+                    <h3 class="pl-6 pt-3 font-bold">Pizza Pepperoni</h3>
+                    <h4 class="pl-6 pt-2 font-extralight">Recipe by Salami</h4>
+                </div>
+                <div class="w-70  h-80 ml-10 mb-6 rounded-sm shadow-sm">
+                    <img src="img/cake.avif" alt="" class="w-full object-cover h-60 ">
+                    <h3 class="pl-6 pt-3 font-bold">Chocolate Cake</h3>
+                    <h4 class="pl-6 pt-2 font-extralight">Recipe by Samson</h4>
+                </div>
+            <div/>
+        </div>
+    </div>
+    <script>
+        const menu = document.querySelector('#mobile-menu');
+        const burger = document.querySelector('#burger');
+
+        burger.addEventListener('click', function(){
+            if(menu.classList.contains('hidden')){
+                menu.classList.remove('hidden');
+            }
+            else{
+                menu.classList.add('hidden')
+            }
+        })
+
+
+    </script>
+</body>
+</html>
+</body>
+</html>
